@@ -1,5 +1,6 @@
 import 'dart:io';
 
+import 'add_contact.dart';
 import 'contact.dart';
 import 'list_contacts.dart';
 import 'manage_contacts.dart';
@@ -21,7 +22,7 @@ void main() {
 
     switch (opcion) {
       case '1':
-        // TODO: implementar la opción de agregar contacto.
+        agregarContacto(agenda);
         break;
       case '2':
         listarContactos(agenda);
