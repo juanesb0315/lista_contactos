@@ -1,11 +1,8 @@
 import 'dart:io';
 
-class Contacto {
-  String nombre;
-  String telefono;
-
-  Contacto(this.nombre, this.telefono);
-}
+import 'contact.dart';
+import 'list_contacts.dart';
+import 'manage_contacts.dart';
 
 void main() {
   List<Contacto> agenda = [];
@@ -27,13 +24,13 @@ void main() {
         // TODO: implementar la opción de agregar contacto.
         break;
       case '2':
-        // TODO: implementar la opción de listar contactos.
+        listarContactos(agenda);
         break;
       case '3':
-        // TODO: implementar la opción de buscar contactos.
+        buscarContacto(agenda);
         break;
       case '4':
-        // TODO: implementar la opción de eliminar contactos.
+        eliminarContacto(agenda);
         break;
       case '5':
         print('Saliendo de la agenda...');
